@@ -1,0 +1,40 @@
+CERT,NAME,STALP,fail_date,quarters_in_window,best_rank_pct,max_prob,rank_pct_by_quarter,flagged_top2pct,lead_days_first_top2pct
+34112,Premier Bank,CO,2015-07-10,1,0.02,0.6419,2015Q1: top 0.0%,True,10.0
+35156,Hometown National Bank,WA,2015-10-02,2,0.03,0.6438,2015Q1: top 0.0%; 2015Q2: top 0.0%,True,94.0
+35259,The Bank of Georgia,GA,2015-10-02,2,0.09,0.3358,2015Q1: top 0.1%; 2015Q2: top 0.1%,True,94.0
+20364,North Milwaukee State Bank,WI,2016-03-11,3,0.08,0.1988,2015Q1: top 0.7%; 2015Q2: top 0.4%; 2015Q3: top 0.1%,True,255.0
+9956,Trust Company Bank,TN,2016-04-29,4,0.02,0.8327,2015Q1: top 0.0%; 2015Q2: top 0.0%; 2015Q3: top 0.0%; 2015Q4: top 0.0%,True,304.0
+35312,First CornerStone Bank,PA,2016-05-06,4,0.06,0.3939,2015Q1: top 0.1%; 2015Q2: top 0.1%; 2015Q3: top 0.1%; 2015Q4: top 0.1%,True,311.0
+11297,The Woodbury Banking Company,GA,2016-08-19,4,0.05,0.2662,2015Q2: top 0.3%; 2015Q3: top 0.2%; 2015Q4: top 0.1%; 2016Q1: top 0.0%,True,324.0
+91,Allied Bank,AR,2016-09-23,4,0.29,0.022,2015Q2: top 0.7%; 2015Q3: top 0.4%; 2015Q4: top 0.4%; 2016Q1: top 0.3%,True,359.0
+34951,Harvest Community Bank,NJ,2017-01-13,4,0.02,0.3905,2015Q4: top 0.0%; 2016Q1: top 0.0%; 2016Q2: top 0.0%; 2016Q3: top 0.0%,True,288.0
+19328,Seaway Bank and Trust Company,IL,2017-01-27,4,0.05,0.2005,2015Q4: top 0.1%; 2016Q1: top 0.1%; 2016Q2: top 0.1%; 2016Q3: top 0.1%,True,302.0
+35495,Proficio Bank,UT,2017-03-03,4,0.07,0.2005,2015Q4: top 0.2%; 2016Q1: top 0.1%; 2016Q2: top 0.1%; 2016Q3: top 0.3%,True,337.0
+58302,First NBC Bank,LA,2017-04-28,4,0.02,0.3779,2016Q1: top 1.3%; 2016Q2: top 1.7%; 2016Q3: top 2.0%; 2016Q4: top 0.0%,True,302.0
+30003,Guaranty Bank,WI,2017-05-05,4,0.27,0.0139,2016Q1: top 0.4%; 2016Q2: top 0.4%; 2016Q3: top 0.3%; 2016Q4: top 0.5%,True,309.0
+1802,Fayette County Bank,IL,2017-05-26,4,0.03,0.2058,2016Q1: top 0.2%; 2016Q2: top 0.0%; 2016Q3: top 0.0%; 2016Q4: top 0.0%,True,330.0
+17719,The Farmers and Merchants State Bank of Argonia,KS,2017-10-13,4,0.03,0.2347,2016Q3: top 2.0%; 2016Q4: top 0.2%; 2017Q1: top 0.1%; 2017Q2: top 0.0%,True,196.0
+30570,Washington Federal Bank For Savings,IL,2017-12-15,4,22.86,0.0,2016Q3: top 22.9%; 2016Q4: top 32.6%; 2017Q1: top 48.9%; 2017Q2: top 47.2%,False,
+10716,The Enloe State Bank,TX,2019-05-31,4,2.1,0.0002,2018Q1: top 8.2%; 2018Q2: top 5.2%; 2018Q3: top 5.3%; 2018Q4: top 2.1%,False,
+58112,Louisa Community Bank,KY,2019-10-25,4,0.02,0.2452,2018Q3: top 0.2%; 2018Q4: top 0.1%; 2019Q1: top 0.0%; 2019Q2: top 0.0%,True,298.0
+58317,Resolute Bank,OH,2019-10-25,4,0.05,0.0768,2018Q3: top 0.1%; 2018Q4: top 0.1%; 2019Q1: top 0.1%; 2019Q2: top 0.1%,True,298.0
+21111,City National Bank of New Jersey,NJ,2019-11-01,4,0.06,0.0986,2018Q3: top 0.1%; 2018Q4: top 0.1%; 2019Q1: top 0.1%; 2019Q2: top 0.1%,True,305.0
+18265,Ericson State Bank,NE,2020-02-14,4,0.24,0.0035,2018Q4: top 0.3%; 2019Q1: top 0.2%; 2019Q2: top 0.3%; 2019Q3: top 0.4%,True,320.0
+14361,The First State Bank,WV,2020-04-03,4,0.04,0.2888,2019Q1: top 0.1%; 2019Q2: top 0.1%; 2019Q3: top 0.0%; 2019Q4: top 0.0%,True,278.0
+16748,First City Bank of Florida,FL,2020-10-16,4,0.06,0.1034,2019Q3: top 0.1%; 2019Q4: top 0.1%; 2020Q1: top 0.1%; 2020Q2: top 0.1%,True,290.0
+15426,Almena State Bank,KS,2020-10-23,4,0.04,0.2627,2019Q3: top 0.1%; 2019Q4: top 0.2%; 2020Q1: top 0.2%; 2020Q2: top 0.0%,True,297.0
+24735,Silicon Valley Bank,CA,2023-03-10,4,35.32,0.0,2021Q4: top 35.3%; 2022Q1: top 48.5%; 2022Q2: top 49.7%; 2022Q3: top 52.3%,False,
+57053,Signature Bank,NY,2023-03-12,4,5.05,0.0003,2021Q4: top 12.3%; 2022Q1: top 6.4%; 2022Q2: top 5.0%; 2022Q3: top 7.9%,False,
+59017,First Republic Bank,CA,2023-05-01,4,52.6,0.0,2022Q1: top 52.6%; 2022Q2: top 65.3%; 2022Q3: top 56.6%; 2022Q4: top 56.6%,False,
+25851,Heartland Tri-State Bank,KS,2023-07-28,4,1.97,0.0008,2022Q2: top 8.6%; 2022Q3: top 2.0%; 2022Q4: top 13.4%; 2023Q1: top 42.9%,True,209.0
+8758,Citizens Bank,IA,2023-11-03,4,0.06,0.0327,2022Q3: top 0.1%; 2022Q4: top 0.1%; 2023Q1: top 1.0%; 2023Q2: top 0.5%,True,307.0
+27332,Republic Bank,PA,2024-04-26,4,0.13,0.0301,2023Q1: top 0.3%; 2023Q2: top 0.3%; 2023Q3: top 0.1%; 2023Q4: top 0.2%,True,301.0
+4134,The First National Bank of Lindsay,OK,2024-10-18,4,4.14,0.0011,2023Q3: top 21.0%; 2023Q4: top 30.2%; 2024Q1: top 6.3%; 2024Q2: top 4.1%,False,
+28611,Pulaski Savings Bank,IL,2025-01-17,4,3.08,0.0017,2023Q4: top 3.1%; 2024Q1: top 6.3%; 2024Q2: top 15.0%; 2024Q3: top 6.8%,False,
+5520,The Santa Anna National Bank,TX,2025-06-27,4,1.01,0.0055,2024Q1: top 22.3%; 2024Q2: top 7.7%; 2024Q3: top 2.7%; 2024Q4: top 1.0%,True,88.0
+57488,Metropolitan Capital Bank & Trust,IL,2026-01-30,3,0.02,0.614,2024Q4: top 0.0%; 2025Q1: top 0.0%; 2025Q2: top 0.1%,True,305.0
+25796,Community Bank and Trust - West Georgia,GA,2026-05-01,2,0.02,0.8657,2025Q1: top 0.1%; 2025Q2: top 0.0%,True,305.0
+28722,Kentland Federal Savings and Loan Association,IN,2026-07-10,1,0.04,0.1347,2025Q2: top 0.0%,True,283.0
+25744,Small Business Bank,KS,2026-07-17,1,0.58,0.0061,2025Q2: top 0.6%,True,290.0
+33802,Tioga-Franklin Savings Bank,PA,2026-08-21,1,0.09,0.0726,2025Q2: top 0.1%,True,325.0
+58590,Nano Banc,CA,2026-09-25,1,1.28,0.0025,2025Q2: top 1.3%,True,360.0

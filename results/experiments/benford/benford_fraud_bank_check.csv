@@ -1,0 +1,6 @@
+bank,period,CERT,report_quarter,benford_loanquality,benford_loanquality_riskiest_pct,benford_broad,benford_broad_riskiest_pct
+Orion Bank (FL),train,22427,2009Q2,0.55,75.3,2.54,48.6
+FirstCity Bank (GA),train,18243,2008Q3,0.63,70.7,2.22,63.4
+Washington Federal Bank for Savings (IL),test,30570,2017Q2,,,3.94,8.8
+Enloe State Bank (TX),test,10716,2018Q4,2.54,0.3,3.44,23.1
+First National Bank of Lindsay (OK),test,4134,2024Q2,1.17,36.9,3.6,12.0

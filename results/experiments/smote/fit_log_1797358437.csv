@@ -1,0 +1,16 @@
+variant,year,train_rows_after_resampling,failure_rows_after_resampling,seconds
+XGBoost_imputed_control,2011,369629,1437,17.1
+XGBoost_imputed_control,2012,400488,1790,17.8
+XGBoost_imputed_control,2013,430186,1977,19.0
+XGBoost_imputed_control,2014,458745,2076,19.7
+XGBoost_imputed_control,2015,486162,2138,24.2
+XGBoost_imputed_control,2016,512344,2167,22.3
+XGBoost_imputed_control,2017,537275,2194,22.6
+XGBoost_imputed_control,2018,561091,2215,23.0
+XGBoost_imputed_control,2019,583913,2218,25.8
+XGBoost_imputed_control,2020,605722,2233,31.4
+XGBoost_imputed_control,2021,626600,2247,25.3
+XGBoost_imputed_control,2022,646819,2249,25.6
+XGBoost_imputed_control,2023,666393,2254,29.0
+XGBoost_imputed_control,2024,685436,2269,27.9
+XGBoost_imputed_control,2025,704034,2279,28.2

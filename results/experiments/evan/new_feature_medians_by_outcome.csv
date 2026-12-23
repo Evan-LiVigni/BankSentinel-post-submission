@@ -1,0 +1,5 @@
+partition,fail_12m,run_risk_index,rate_risk_exposure
+train,0,0.0,-0.02526031820467199
+train,1,0.0,-0.07166607206564395
+validation,0,0.0,-0.019273781590066097
+validation,1,0.0,-0.0193014994813115

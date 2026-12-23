@@ -1,0 +1,5 @@
+signal,flagged_rows,failures_flagged,model_misses_caught_by_flag,model_misses_total,flagged_rows_not_in_model_top2
+unpaid_interest_vs_peers,1135,5,2,55,1112
+unpaid_interest_vs_expected,1090,18,6,55,988
+abnormal_provision,1089,67,9,55,875
+bad_loans_vs_expected,1089,29,3,55,944
