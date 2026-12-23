@@ -1,0 +1,67 @@
+feature,label,missing_train_pct,missing_validation_pct,missing_test_pct,why
+ag_to_loans,Farm loans / loans,11.604099906588917,4.155497164494696,2.0470842978351373,"savings institutions filed the OTS Thrift Financial Report until 2012, which lacks this item; also blank for some non-bank charters"
+loan_growth_yoy,"Loan growth, past year",10.59566745654603,1.57921278233405,1.8391596037199949,needs a report from a year earlier (all of 2000 and a bank's first year)
+past_due_30_89_to_assets,Loans 30-89 days late / assets,10.205478929055937,0.0,0.0,not in the FDIC data for 2000
+htm_unrealized_to_equity,"Unrealized gain or loss, held-to-maturity securities / equity",10.155082759164848,2.6479461386699223,0.32343841306799903,"savings institutions filed the OTS Thrift Financial Report until 2012, which lacks this item"
+long_term_assets_to_assets,Assets maturing in 5+ years / assets,10.155082759164848,2.647061425626598,0.32343841306799903,"savings institutions filed the OTS Thrift Financial Report until 2012, which lacks this item"
+afs_unrealized_to_equity,"Unrealized gain or loss, available-for-sale securities / equity",10.155082759164848,2.6479461386699223,0.32343841306799903,"savings institutions filed the OTS Thrift Financial Report until 2012, which lacks this item"
+brokered_change_yoy,"Change in brokered deposit share, past year",10.133702565877721,1.212056869354425,1.4500369190905673,needs a report from a year earlier (all of 2000 and a bank's first year)
+uninsured_change_yoy,"Change in uninsured deposit share, past year",9.94255345684637,0.9776079128734594,1.141094345263711,needs a report from a year earlier (all of 2000 and a bank's first year)
+unpledged_securities_to_assets,Unpledged securities / assets,9.94000819574076,2.4090736169723352,0.0,"savings institutions filed the OTS Thrift Financial Report until 2012, which lacks this item"
+deposit_growth_yoy,"Deposit growth, past year",9.926009259659903,0.9634525041802691,1.131581450761711,needs a report from a year earlier (all of 2000 and a bank's first year)
+roa_change_yoy,"Change in ROA, past year",9.07894636371272,0.04777450433951748,0.15447128691342812,needs a report from a year earlier (all of 2000 and a bank's first year)
+noncurrent_change_yoy,"Change in problem loans, past year",9.07894636371272,0.04777450433951748,0.15447128691342812,needs a report from a year earlier (all of 2000 and a bank's first year)
+asset_growth_yoy,"Asset growth, past year",9.07894636371272,0.04777450433951748,0.15447128691342812,needs a report from a year earlier (all of 2000 and a bank's first year)
+equity_ratio_change_yoy,"Change in equity ratio, past year",9.07894636371272,0.04777450433951748,0.15447128691342812,needs a report from a year earlier (all of 2000 and a bank's first year)
+other_borrowings_change_yoy,"Change in borrowings share, past year",9.07894636371272,0.04777450433951748,0.15447128691342812,needs a report from a year earlier (all of 2000 and a bank's first year)
+restructured_loans_to_loans,Restructured (softened) loans / loans,1.9603601035412217,1.808353460555069,2.0470842978351373,
+consumer_to_loans,Consumer loans / loans,1.9603601035412217,1.808353460555069,2.0470842978351373,
+construction_to_loans,Construction & land loans / loans,1.9170906647458428,1.5703656519008058,1.7259108596485666,
+multifamily_to_loans,Apartment (multifamily) loans / loans,1.9170906647458428,1.5703656519008058,1.7259108596485666,
+cre_nonres_to_loans,Commercial real estate loans / loans,1.9170906647458428,1.5703656519008058,1.7259108596485666,
+residential_to_loans,Home mortgages / loans,1.9170906647458428,1.5703656519008058,1.7259108596485666,
+ci_to_loans,Business (C&I) loans / loans,1.7493579578861096,1.5703656519008058,1.7259108596485666,
+brokered_to_deposits,Brokered deposits / deposits,1.196018193526383,1.1802071997947465,1.319574365920282,
+uninsured_to_deposits,Uninsured deposits / deposits,0.9867977306451982,0.9422193911404836,1.0097258021408544,
+leverage_ratio,Tier 1 leverage ratio,0.22703729062045827,0.25125850430412894,0.3238914080442848,
+tangible_equity_ratio,Tangible equity ratio,0.21507456342408884,0.237987808654263,0.32343841306799903,
+insider_loans_to_equity,Loans to executives / equity,0.21507456342408884,0.23887252169758738,0.32343841306799903,
+construction_to_capital,Construction loans / equity,0.21507456342408884,0.23887252169758738,0.32343841306799903,
+cre_to_capital,Commercial real estate loans / equity,0.21507456342408884,0.23887252169758738,0.32343841306799903,
+dividends_to_equity,Dividends paid / equity (annualized),0.21507456342408884,0.23887252169758738,0.32343841306799903,
+roa_quarterly,Return on assets (latest quarter),0.21507456342408884,0.237987808654263,0.32343841306799903,
+texas_ratio,Texas ratio (bad assets / capital cushion),0.21507456342408884,0.23887252169758738,0.32343841306799903,
+provision_to_assets,Loan-loss provisions / assets,0.21507456342408884,0.237987808654263,0.32343841306799903,
+oreo_to_assets,Foreclosed real estate / assets,0.21507456342408884,0.237987808654263,0.32343841306799903,
+core_deposits_to_assets,Core deposits / assets,0.01730777551815153,0.237987808654263,0.32343841306799903,
+equity_to_assets,Equity / assets,0.0,0.0,0.0,
+other_borrowings_to_assets,Other borrowings / assets,0.0,0.0,0.0,
+securities_to_assets,Securities / assets,0.0,0.0,0.0,
+cost_of_funds,Cost of funds,0.0,0.0,0.0,
+net_interest_margin,Net interest margin,0.0,0.0,0.0,
+nonperforming_assets_ratio,Nonperforming assets / assets,0.0,0.0,0.0,
+loans_to_deposits,Loans / deposits,0.0,0.0,0.0,
+net_chargeoff_ratio,Net charge-offs / loans,0.0,0.0,0.0,
+past_due_90_to_assets,Loans 90+ days late / assets,0.0,0.0,0.0,
+reserve_to_loans,Loan-loss reserve / loans,0.0,0.0,0.0,
+roa,Return on assets (year to date),0.0,0.0,0.0,
+pretax_roa,Pretax return on assets,0.0,0.0,0.0,
+noninterest_expense_to_assets,Operating costs / assets,0.0,0.0,0.0,
+efficiency_ratio,Efficiency ratio (costs / revenue),0.0,0.0,0.0,
+noncurrent_loans_ratio,Problem (noncurrent) loans / loans,0.0,0.0,0.0,
+cash_to_assets,Cash / assets,0.0,0.0,0.0,
+community_bank,Community bank,0.0,0.0,0.0,
+mutual,Mutual ownership,0.0,0.0,0.0,
+bank_age_years,Bank age (years),0.0,0.0,0.0,
+log_assets,Bank size,0.0,0.0,0.0,
+loans_to_assets,Loans / assets,0.0,0.0,0.0,
+subchapter_s,Subchapter S corporation,0.0,0.0,0.0,
+charter_national,National charter,0.0,0.0,0.0,
+national_failures_past_year,"US bank failures, past year",0.0,0.0,0.0,
+state_failures_past_year,"Bank failures in the same state, past year",0.0,0.0,0.0,
+state_median_roa,Typical ROA of banks in the same state,0.0,0.0,0.0,
+state_median_noncurrent,Typical problem-loan ratio of banks in the same state,0.0,0.0,0.0,
+charter_savings,Savings institution charter,0.0,0.0,0.0,
+charter_state_nonmember,State non-member charter,0.0,0.0,0.0,
+charter_state_member,State member charter,0.0,0.0,0.0,
+unused_commitments_to_assets,Unused credit lines / assets,0.0,0.0,0.0,

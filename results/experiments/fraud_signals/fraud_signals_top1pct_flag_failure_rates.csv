@@ -1,0 +1,6 @@
+signal,flagged_rows,failure_rate_pct
+all banks,505918,0.427
+unpaid_interest_vs_peers,5079,0.433
+unpaid_interest_vs_expected,4576,1.377
+abnormal_provision,4270,5.55
+bad_loans_vs_expected,4270,1.71

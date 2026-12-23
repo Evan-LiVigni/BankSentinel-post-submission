@@ -1,0 +1,33 @@
+{
+  "locked_at_utc": "2026-12-14T23:28:51.660148+00:00",
+  "selection_rule": "per model family, the hyperparameters with the highest pooled validation PR-AUC (2011-2014, annual refits); primary model = family with the highest validation PR-AUC",
+  "chosen": {
+    "Logistic": {
+      "C": 0.01
+    },
+    "RandomForest": {
+      "max_depth": 12,
+      "min_samples_leaf": 20
+    },
+    "XGBoost": {
+      "max_depth": 5,
+      "n_estimators": 300
+    }
+  },
+  "primary": {
+    "model": "XGBoost",
+    "params": {
+      "max_depth": 5,
+      "n_estimators": 300
+    },
+    "validation_PR_AUC": 0.4539596440768857,
+    "validation_ROC_AUC": 0.9888669268520784
+  },
+  "risk_bands_probability_cutoffs": {
+    "critical": 0.3222321644425393,
+    "high": 0.023148792982101426,
+    "watch": 0.0018858789117075503
+  },
+  "risk_band_rule": "Critical >= validation 99.5th pct, High >= 98th, Watch >= 95th, else Low",
+  "validation_predictions_sha256": "c7819b7da0321dc75a6c243aa90402cb22dc7756457bb456eddd99449e8b145b"
+}

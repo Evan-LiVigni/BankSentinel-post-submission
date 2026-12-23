@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+data/interim/
+data/raw/fdic_raw/
+data/raw/fdic_raw_fix/
+results/models/primary_*.joblib
+*.log
+.env
+results/experiments/*/cache/
+dashboard/node_modules/
+dashboard/dist/
+data/processed/banksentinel_panel.parquet
+.venv/

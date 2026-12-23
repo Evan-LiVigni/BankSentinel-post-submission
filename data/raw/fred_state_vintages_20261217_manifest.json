@@ -1,0 +1,517 @@
+{
+ "source": "FRED/ALFRED API, fred/series/observations, output_type=1 (all real-time periods)",
+ "pulled_utc": "2026-12-17T13:20:01.816325+00:00",
+ "observation_start": "1997-01-01",
+ "series": [
+  {
+   "series": "AKUR",
+   "rows": 1506,
+   "count_reported": 1506
+  },
+  {
+   "series": "ALUR",
+   "rows": 1560,
+   "count_reported": 1560
+  },
+  {
+   "series": "ARUR",
+   "rows": 1513,
+   "count_reported": 1513
+  },
+  {
+   "series": "AZUR",
+   "rows": 1487,
+   "count_reported": 1487
+  },
+  {
+   "series": "CAUR",
+   "rows": 1277,
+   "count_reported": 1277
+  },
+  {
+   "series": "COUR",
+   "rows": 1540,
+   "count_reported": 1540
+  },
+  {
+   "series": "CTUR",
+   "rows": 1453,
+   "count_reported": 1453
+  },
+  {
+   "series": "DCUR",
+   "rows": 1589,
+   "count_reported": 1589
+  },
+  {
+   "series": "DEUR",
+   "rows": 1610,
+   "count_reported": 1610
+  },
+  {
+   "series": "FLUR",
+   "rows": 1637,
+   "count_reported": 1637
+  },
+  {
+   "series": "GAUR",
+   "rows": 1607,
+   "count_reported": 1607
+  },
+  {
+   "series": "HIUR",
+   "rows": 1520,
+   "count_reported": 1520
+  },
+  {
+   "series": "IAUR",
+   "rows": 1326,
+   "count_reported": 1326
+  },
+  {
+   "series": "IDUR",
+   "rows": 1594,
+   "count_reported": 1594
+  },
+  {
+   "series": "ILUR",
+   "rows": 1363,
+   "count_reported": 1363
+  },
+  {
+   "series": "INUR",
+   "rows": 1470,
+   "count_reported": 1470
+  },
+  {
+   "series": "KSUR",
+   "rows": 1428,
+   "count_reported": 1428
+  },
+  {
+   "series": "KYUR",
+   "rows": 1466,
+   "count_reported": 1466
+  },
+  {
+   "series": "LAUR",
+   "rows": 1652,
+   "count_reported": 1652
+  },
+  {
+   "series": "MAUR",
+   "rows": 1380,
+   "count_reported": 1380
+  },
+  {
+   "series": "MDUR",
+   "rows": 1639,
+   "count_reported": 1639
+  },
+  {
+   "series": "MEUR",
+   "rows": 1427,
+   "count_reported": 1427
+  },
+  {
+   "series": "MIUR",
+   "rows": 1438,
+   "count_reported": 1438
+  },
+  {
+   "series": "MNUR",
+   "rows": 1452,
+   "count_reported": 1452
+  },
+  {
+   "series": "MOUR",
+   "rows": 1526,
+   "count_reported": 1526
+  },
+  {
+   "series": "MSUR",
+   "rows": 1611,
+   "count_reported": 1611
+  },
+  {
+   "series": "MTUR",
+   "rows": 1498,
+   "count_reported": 1498
+  },
+  {
+   "series": "NCUR",
+   "rows": 1620,
+   "count_reported": 1620
+  },
+  {
+   "series": "NDUR",
+   "rows": 1363,
+   "count_reported": 1363
+  },
+  {
+   "series": "NEUR",
+   "rows": 1352,
+   "count_reported": 1352
+  },
+  {
+   "series": "NHUR",
+   "rows": 1241,
+   "count_reported": 1241
+  },
+  {
+   "series": "NJUR",
+   "rows": 1313,
+   "count_reported": 1313
+  },
+  {
+   "series": "NMUR",
+   "rows": 1554,
+   "count_reported": 1554
+  },
+  {
+   "series": "NVUR",
+   "rows": 1685,
+   "count_reported": 1685
+  },
+  {
+   "series": "NYUR",
+   "rows": 1234,
+   "count_reported": 1234
+  },
+  {
+   "series": "OHUR",
+   "rows": 1323,
+   "count_reported": 1323
+  },
+  {
+   "series": "OKUR",
+   "rows": 1393,
+   "count_reported": 1393
+  },
+  {
+   "series": "ORUR",
+   "rows": 1415,
+   "count_reported": 1415
+  },
+  {
+   "series": "PAUR",
+   "rows": 1433,
+   "count_reported": 1433
+  },
+  {
+   "series": "RIUR",
+   "rows": 1510,
+   "count_reported": 1510
+  },
+  {
+   "series": "SCUR",
+   "rows": 1625,
+   "count_reported": 1625
+  },
+  {
+   "series": "SDUR",
+   "rows": 1399,
+   "count_reported": 1399
+  },
+  {
+   "series": "TNUR",
+   "rows": 1565,
+   "count_reported": 1565
+  },
+  {
+   "series": "TXUR",
+   "rows": 1222,
+   "count_reported": 1222
+  },
+  {
+   "series": "UTUR",
+   "rows": 1436,
+   "count_reported": 1436
+  },
+  {
+   "series": "VAUR",
+   "rows": 1569,
+   "count_reported": 1569
+  },
+  {
+   "series": "VTUR",
+   "rows": 1471,
+   "count_reported": 1471
+  },
+  {
+   "series": "WAUR",
+   "rows": 1529,
+   "count_reported": 1529
+  },
+  {
+   "series": "WIUR",
+   "rows": 1376,
+   "count_reported": 1376
+  },
+  {
+   "series": "WVUR",
+   "rows": 1654,
+   "count_reported": 1654
+  },
+  {
+   "series": "WYUR",
+   "rows": 1517,
+   "count_reported": 1517
+  },
+  {
+   "series": "AKSTHPI",
+   "rows": 5961,
+   "count_reported": 5961
+  },
+  {
+   "series": "ALSTHPI",
+   "rows": 5884,
+   "count_reported": 5884
+  },
+  {
+   "series": "ARSTHPI",
+   "rows": 5863,
+   "count_reported": 5863
+  },
+  {
+   "series": "AZSTHPI",
+   "rows": 5851,
+   "count_reported": 5851
+  },
+  {
+   "series": "CASTHPI",
+   "rows": 5848,
+   "count_reported": 5848
+  },
+  {
+   "series": "COSTHPI",
+   "rows": 5929,
+   "count_reported": 5929
+  },
+  {
+   "series": "CTSTHPI",
+   "rows": 5923,
+   "count_reported": 5923
+  },
+  {
+   "series": "DCSTHPI",
+   "rows": 5870,
+   "count_reported": 5870
+  },
+  {
+   "series": "DESTHPI",
+   "rows": 5957,
+   "count_reported": 5957
+  },
+  {
+   "series": "FLSTHPI",
+   "rows": 5742,
+   "count_reported": 5742
+  },
+  {
+   "series": "GASTHPI",
+   "rows": 5680,
+   "count_reported": 5680
+  },
+  {
+   "series": "HISTHPI",
+   "rows": 5998,
+   "count_reported": 5998
+  },
+  {
+   "series": "IASTHPI",
+   "rows": 5620,
+   "count_reported": 5620
+  },
+  {
+   "series": "IDSTHPI",
+   "rows": 5931,
+   "count_reported": 5931
+  },
+  {
+   "series": "ILSTHPI",
+   "rows": 5745,
+   "count_reported": 5745
+  },
+  {
+   "series": "INSTHPI",
+   "rows": 5724,
+   "count_reported": 5724
+  },
+  {
+   "series": "KSSTHPI",
+   "rows": 5607,
+   "count_reported": 5607
+  },
+  {
+   "series": "KYSTHPI",
+   "rows": 5411,
+   "count_reported": 5411
+  },
+  {
+   "series": "LASTHPI",
+   "rows": 5697,
+   "count_reported": 5697
+  },
+  {
+   "series": "MASTHPI",
+   "rows": 6022,
+   "count_reported": 6022
+  },
+  {
+   "series": "MDSTHPI",
+   "rows": 5679,
+   "count_reported": 5679
+  },
+  {
+   "series": "MESTHPI",
+   "rows": 5999,
+   "count_reported": 5999
+  },
+  {
+   "series": "MISTHPI",
+   "rows": 5719,
+   "count_reported": 5719
+  },
+  {
+   "series": "MNSTHPI",
+   "rows": 5785,
+   "count_reported": 5785
+  },
+  {
+   "series": "MOSTHPI",
+   "rows": 5456,
+   "count_reported": 5456
+  },
+  {
+   "series": "MSSTHPI",
+   "rows": 5545,
+   "count_reported": 5545
+  },
+  {
+   "series": "MTSTHPI",
+   "rows": 5887,
+   "count_reported": 5887
+  },
+  {
+   "series": "NCSTHPI",
+   "rows": 5627,
+   "count_reported": 5627
+  },
+  {
+   "series": "NDSTHPI",
+   "rows": 5813,
+   "count_reported": 5813
+  },
+  {
+   "series": "NESTHPI",
+   "rows": 5580,
+   "count_reported": 5580
+  },
+  {
+   "series": "NHSTHPI",
+   "rows": 6098,
+   "count_reported": 6098
+  },
+  {
+   "series": "NJSTHPI",
+   "rows": 5846,
+   "count_reported": 5846
+  },
+  {
+   "series": "NMSTHPI",
+   "rows": 5766,
+   "count_reported": 5766
+  },
+  {
+   "series": "NVSTHPI",
+   "rows": 6026,
+   "count_reported": 6026
+  },
+  {
+   "series": "NYSTHPI",
+   "rows": 6019,
+   "count_reported": 6019
+  },
+  {
+   "series": "OHSTHPI",
+   "rows": 5740,
+   "count_reported": 5740
+  },
+  {
+   "series": "OKSTHPI",
+   "rows": 5870,
+   "count_reported": 5870
+  },
+  {
+   "series": "ORSTHPI",
+   "rows": 5519,
+   "count_reported": 5519
+  },
+  {
+   "series": "PASTHPI",
+   "rows": 5908,
+   "count_reported": 5908
+  },
+  {
+   "series": "RISTHPI",
+   "rows": 5860,
+   "count_reported": 5860
+  },
+  {
+   "series": "SCSTHPI",
+   "rows": 5569,
+   "count_reported": 5569
+  },
+  {
+   "series": "SDSTHPI",
+   "rows": 5717,
+   "count_reported": 5717
+  },
+  {
+   "series": "TNSTHPI",
+   "rows": 5842,
+   "count_reported": 5842
+  },
+  {
+   "series": "TXSTHPI",
+   "rows": 5341,
+   "count_reported": 5341
+  },
+  {
+   "series": "UTSTHPI",
+   "rows": 5802,
+   "count_reported": 5802
+  },
+  {
+   "series": "VASTHPI",
+   "rows": 5673,
+   "count_reported": 5673
+  },
+  {
+   "series": "VTSTHPI",
+   "rows": 5977,
+   "count_reported": 5977
+  },
+  {
+   "series": "WASTHPI",
+   "rows": 5900,
+   "count_reported": 5900
+  },
+  {
+   "series": "WISTHPI",
+   "rows": 5873,
+   "count_reported": 5873
+  },
+  {
+   "series": "WVSTHPI",
+   "rows": 5967,
+   "count_reported": 5967
+  },
+  {
+   "series": "WYSTHPI",
+   "rows": 5781,
+   "count_reported": 5781
+  }
+ ]
+}

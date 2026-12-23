@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* Risk band palette, shared by chips, charts and tables */
+  --band-low: var(--success);
+  --band-watch: oklch(0.78 0.15 85);
+  --band-high: oklch(0.68 0.18 45);
+  --band-critical: var(--danger);
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, sans-serif;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
