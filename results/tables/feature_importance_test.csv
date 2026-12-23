@@ -1,0 +1,59 @@
+feature,mean_abs,mean_on_failures,label,group
+leverage_ratio,0.83440405,0.1349411,Tier 1 leverage ratio,Capital
+cost_of_funds,0.69932294,-0.46447846,Cost of funds,Liquidity & funding
+pretax_roa,0.32313874,0.076274544,Pretax return on assets,Earnings
+securities_to_assets,0.27631244,-0.04894148,Securities / assets,Liquidity & funding
+state_median_roa,0.25630975,-0.20963578,Typical ROA of banks in the same state,Local & national stress
+noncurrent_change_yoy,0.2545698,-0.053464647,"Change in problem loans, past year",Growth
+afs_unrealized_to_equity,0.24992715,0.13704658,"Unrealized gain or loss, available-for-sale securities / equity",Interest-rate risk
+past_due_30_89_to_assets,0.24160977,-0.08830012,Loans 30-89 days late / assets,Asset quality
+nonperforming_assets_ratio,0.23891033,-0.019515477,Nonperforming assets / assets,Asset quality
+texas_ratio,0.23683406,1.1779405,Texas ratio (bad assets / capital cushion),Asset quality
+construction_to_capital,0.19570875,-0.13367838,Construction loans / equity,Loan concentration
+ag_to_loans,0.18593372,0.13120697,Farm loans / loans,Loan concentration
+noncurrent_loans_ratio,0.16403554,-0.041555606,Problem (noncurrent) loans / loans,Asset quality
+reserve_to_loans,0.16267319,-0.04395727,Loan-loss reserve / loans,Asset quality
+national_failures_past_year,0.15452926,-0.20079346,"US bank failures, past year",Local & national stress
+roa_quarterly,0.14466399,0.013709616,Return on assets (latest quarter),Earnings
+state_median_noncurrent,0.13083579,-0.13893041,Typical problem-loan ratio of banks in the same state,Local & national stress
+loans_to_assets,0.12209928,0.004467249,Loans / assets,Loan concentration
+log_assets,0.12117421,0.025937604,Bank size,Bank profile
+brokered_to_deposits,0.10579784,-0.027230047,Brokered deposits / deposits,Liquidity & funding
+ci_to_loans,0.105559014,0.12458215,Business (C&I) loans / loans,Loan concentration
+tangible_equity_ratio,0.10461617,0.1475288,Tangible equity ratio,Capital
+equity_ratio_change_yoy,0.10081124,0.30452812,"Change in equity ratio, past year",Growth
+consumer_to_loans,0.097811095,-0.034386218,Consumer loans / loans,Loan concentration
+efficiency_ratio,0.097642735,0.05866002,Efficiency ratio (costs / revenue),Earnings
+subchapter_s,0.09266308,0.021412015,Subchapter S corporation,Bank profile
+residential_to_loans,0.08993991,0.03405579,Home mortgages / loans,Loan concentration
+asset_growth_yoy,0.08797994,-0.016933257,"Asset growth, past year",Growth
+uninsured_to_deposits,0.08553184,0.00037312286,Uninsured deposits / deposits,Liquidity & funding
+equity_to_assets,0.08033215,0.011547014,Equity / assets,Capital
+core_deposits_to_assets,0.07988521,0.052130796,Core deposits / assets,Liquidity & funding
+noninterest_expense_to_assets,0.077348314,0.011431196,Operating costs / assets,Earnings
+multifamily_to_loans,0.076989524,-0.008619151,Apartment (multifamily) loans / loans,Loan concentration
+cre_to_capital,0.07526823,0.034289498,Commercial real estate loans / equity,Loan concentration
+cre_nonres_to_loans,0.06741001,0.013844437,Commercial real estate loans / loans,Loan concentration
+bank_age_years,0.06670335,0.009665384,Bank age (years),Bank profile
+construction_to_loans,0.06571161,0.00579783,Construction & land loans / loans,Loan concentration
+net_chargeoff_ratio,0.06489927,-0.024602102,Net charge-offs / loans,Asset quality
+deposit_growth_yoy,0.06318482,0.007747663,"Deposit growth, past year",Growth
+charter_state_nonmember,0.05699674,0.00015968457,State non-member charter,Bank profile
+loans_to_deposits,0.055039845,0.013295691,Loans / deposits,Liquidity & funding
+htm_unrealized_to_equity,0.054446593,0.020039156,"Unrealized gain or loss, held-to-maturity securities / equity",Interest-rate risk
+brokered_change_yoy,0.050834633,-0.020905627,"Change in brokered deposit share, past year",Growth
+roa,0.050772358,0.03707037,Return on assets (year to date),Earnings
+roa_change_yoy,0.049452636,0.032296587,"Change in ROA, past year",Growth
+cash_to_assets,0.048135016,-0.013784831,Cash / assets,Liquidity & funding
+net_interest_margin,0.047077592,-0.030167349,Net interest margin,Earnings
+oreo_to_assets,0.046745278,0.029514087,Foreclosed real estate / assets,Asset quality
+charter_national,0.046270534,-0.008613728,National charter,Bank profile
+community_bank,0.03601549,0.013383904,Community bank,Bank profile
+provision_to_assets,0.035393234,0.018432997,Loan-loss provisions / assets,Asset quality
+loan_growth_yoy,0.035370518,-0.014314988,"Loan growth, past year",Growth
+other_borrowings_to_assets,0.033993263,-0.005933109,Other borrowings / assets,Liquidity & funding
+past_due_90_to_assets,0.025752794,-0.0032020821,Loans 90+ days late / assets,Asset quality
+state_failures_past_year,0.019952236,-0.018371504,"Bank failures in the same state, past year",Local & national stress
+charter_state_member,0.012545762,0.006210849,State member charter,Bank profile
+mutual,0.001678066,-0.000797061,Mutual ownership,Bank profile
+charter_savings,0.0013599247,9.64252e-05,Savings institution charter,Bank profile

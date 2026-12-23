@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BankSentinel: bank failure early warning</title>
+<link rel="icon" href="data:,">
+<script src="/static/chart.umd.min.js"></script>
+<style>
+  :root { --ink:#1d2433; --muted:#5f6b7a; --line:#e3e7ee; --bg:#f6f7f9; --card:#fff; --navy:#14213d;
+          --low:#2e8b57; --watch:#c99a06; --high:#e0701b; --critical:#c0392b; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:var(--navy); color:#fff; padding:22px 32px 18px; }
+  header h1 { margin:0; font-size:24px; letter-spacing:.2px; }
+  header p { margin:4px 0 0; color:#c9d1e0; font-size:14px; }
+  nav { display:flex; gap:4px; padding:0 32px; background:var(--navy); }
+  nav button { background:none; border:0; color:#c9d1e0; padding:10px 14px; font-size:14px; cursor:pointer; border-bottom:3px solid transparent; }
+  nav button.on { color:#fff; border-bottom-color:#f0b429; }
+  main { max-width:1120px; margin:0 auto; padding:24px 32px 48px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:20px 22px; margin-bottom:18px; }
+  .search { display:flex; gap:10px; }
+  .search input { flex:1; padding:12px 14px; font-size:16px; border:1px solid #c7cfdb; border-radius:8px; }
+  .search button, .btn { padding:12px 18px; background:var(--navy); color:#fff; border:0; border-radius:8px; font-size:15px; cursor:pointer; }
+  #results { margin-top:12px; }
+  .hit { display:flex; justify-content:space-between; padding:10px 12px; border:1px solid var(--line); border-radius:8px; margin-top:6px; cursor:pointer; }
+  .hit:hover { background:#f2f5fa; }
+  .hit small { color:var(--muted); }
+  .muted { color:var(--muted); }
+  .grid { display:grid; grid-template-columns: 1.1fr 1.9fr; gap:18px; }
+  .score { text-align:center; }
+  .prob { font-size:44px; font-weight:700; margin:6px 0 0; }
+  .chip { display:inline-block; padding:5px 14px; border-radius:999px; color:#fff; font-weight:600; letter-spacing:.3px; }
+  .Low { background:var(--low); } .Watch { background:var(--watch); } .High { background:var(--high); } .Critical { background:var(--critical); }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:7px 6px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; font-size:12px; text-transform:uppercase; letter-spacing:.4px; }
+  td.num, th.num { text-align:right; font-variant-numeric:tabular-nums; }
+  td.up, td.down { white-space:nowrap; }
+  .up { color:var(--critical); font-weight:600; } .down { color:var(--low); font-weight:600; }
+  .charts { display:grid; grid-template-columns:repeat(3, 1fr); gap:14px; }
+  .charts div { height:170px; }
+  .badge { font-size:12px; padding:2px 8px; border-radius:6px; background:#eef2f8; color:var(--muted); margin-left:6px; }
+  .note { font-size:13px; color:var(--muted); }
+  .hidden { display:none; }
+  h2 { font-size:18px; margin:0 0 10px; } h3 { font-size:15px; margin:0 0 8px; }
+  .kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+  .kpi { border:1px solid var(--line); border-radius:8px; padding:12px; }
+  .kpi b { font-size:22px; display:block; }
+  @media (max-width: 860px) { .grid, .charts, .kpis { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>BankSentinel</h1>
+  <p>Estimates the chance that a US bank fails within 12 months, from its latest FDIC call report. Built for advisors who place client cash at partner banks.</p>
+</header>
+<nav><button id="tab-lookup" class="on" onclick="show('lookup')">Look up a bank</button><button id="tab-backtest" onclick="show('backtest')">Backtest: banks that failed</button><button id="tab-about" onclick="show('about')">How it works</button></nav>
+<main>
+<section id="lookup">
+  <div class="card">
+    <div class="search"><input id="q" placeholder="Bank name, for example: Citizens, Valley, First National" onkeydown="if(event.key==='Enter')doSearch()"><button onclick="doSearch()">Search</button></div>
+    <div id="results"></div>
+  </div>
+  <div id="bank" class="hidden">
+    <div class="card"><h2 id="bname"></h2><div id="bmeta" class="muted"></div></div>
+    <div class="grid">
+      <div class="card score">
+        <div class="muted">Chance of failure in the next 12 months</div>
+        <div class="prob" id="prob"></div>
+        <div style="margin:8px 0"><span id="band" class="chip"></span></div>
+        <div id="pct" class="muted"></div>
+        <p class="note" id="bandnote"></p>
+      </div>
+      <div class="card">
+        <h3>What moves this score</h3>
+        <table><thead><tr><th>Factor</th><th class="num">This bank</th><th class="num">Typical bank</th><th>Effect</th></tr></thead><tbody id="drivers"></tbody></table>
+        <p class="note">Effects compare this bank with the average bank in the model's training data (2000-2025). "Typical bank" is the median US bank in the latest quarter.</p>
+      </div>
+    </div>
+    <div class="card"><h3>Trends over the last six quarters</h3><div class="charts"><div><canvas id="c0"></canvas></div><div><canvas id="c1"></canvas></div><div><canvas id="c2"></canvas></div><div><canvas id="c3"></canvas></div><div><canvas id="c4"></canvas></div><div><canvas id="c5"></canvas></div></div></div>
+    <div class="card"><h3>Key ratios vs. the typical US bank</h3><table><thead><tr><th>Ratio</th><th class="num">This bank</th><th class="num">Typical bank</th></tr></thead><tbody id="ratios"></tbody></table></div>
+  </div>
+</section>
+<section id="backtest" class="hidden">
+  <div class="card"><h2>Out-of-sample backtest, 2015-2025</h2>
+  <p class="note">Each row is a bank that failed during the test period. The rank comes from a model that was trained only on earlier years, so it shows what BankSentinel would have said at the time. "Top 2%" means the bank was among the riskiest 2% of all US banks that quarter. These ranks come from version 2 (66 features), which was tested after the original lock; the locked version 1 flagged 32 of the same 39 banks.</p>
+  <table><thead><tr><th>Bank</th><th>State</th><th>Failed</th><th class="num">Best rank before failure</th><th class="num">Warning lead time</th></tr></thead><tbody id="cases"></tbody></table></div>
+</section>
+<section id="about" class="hidden">
+  <div class="card"><h2>How it works</h2>
+  <div class="kpis" id="kpis"></div>
+  <p>BankSentinel reads each bank's quarterly call report (capital, problem loans, earnings, funding, securities losses, loan mix and growth) from the FDIC BankFind Suite API and scores it with a model trained on 2000-2025 data, including about 580 bank failures. Scores assume call-report data become usable one quarter after the report date.</p>
+  <p><b>Version 2</b> adds eight call-report measures, each for a stated reason: restructured loans, unpledged securities, long-term assets, dividends, loans to executives, unused credit lines, and one-year changes in borrowings and uninsured deposits. They were checked on 2011-2014 first; the test figures above were computed after the original model was locked.</p>
+  <p><b>Risk bands</b> were set from the validation years, before testing: Critical is the riskiest 0.5% of banks, High the next 1.5%, Watch the next 3%, and Low everything else.</p>
+  <p><b>Use case.</b> Wealth managers and broker-dealers sweep client cash into deposit accounts at partner banks. Deposit insurance covers $250,000 per depositor per bank, and a failure can delay access and expose uninsured balances. BankSentinel helps decide which partner banks to watch, cap or replace.</p>
+  <p class="note">Educational project for FINA 4390 (Northeastern University). Model scores are statistical estimates from public data, not ratings, not investment advice and not a statement that any bank will fail. The FDIC is the authoritative source for bank data.</p></div>
+</section>
+</main>
+<script>
+const fmtPct = v => v === null || v === undefined ? "n/a" : v.toFixed(2);
+const charts = [];
+function show(id) { for (const s of ["lookup", "backtest", "about"]) { document.getElementById(s).classList.toggle("hidden", s !== id); document.getElementById("tab-" + s).classList.toggle("on", s === id); } }
+async function doSearch() {
+  const q = document.getElementById("q").value.trim(); const box = document.getElementById("results");
+  if (q.length < 2) { box.innerHTML = '<p class="muted">Type at least two letters.</p>'; return; }
+  box.innerHTML = '<p class="muted">Searching the FDIC database...</p>';
+  const r = await (await fetch("/api/search?q=" + encodeURIComponent(q))).json();
+  if (!r.results.length) { box.innerHTML = '<p class="muted">No active banks found.</p>'; return; }
+  box.innerHTML = r.results.map(b => `<div class="hit" onclick="loadBank(${b.CERT})"><span><b>${b.NAME}</b> <small>${b.CITY || ""}, ${b.STALP || ""}</small></span><small>FDIC cert ${b.CERT} · $${(b.ASSET / 1e6).toFixed(2)}B assets</small></div>`).join("")
+    + `<p class="note">Source: ${r.source === "live" ? "live FDIC BankFind API" : "offline snapshot (FDIC API unreachable)"}</p>`;
+}
+async function loadBank(cert) {
+  const res = await fetch("/api/bank/" + cert); const d = await res.json();
+  if (!res.ok) { alert(d.error); return; }
+  document.getElementById("bank").classList.remove("hidden");
+  document.getElementById("bname").textContent = d.name || ("FDIC cert " + cert);
+  document.getElementById("bmeta").innerHTML = `${d.city || ""}, ${d.state} · FDIC cert ${cert} · $${(d.assets_thousands / 1e6).toFixed(2)}B assets · call report ${d.report_quarter}<span class="badge">${d.source === "live" ? "Live FDIC API" : "Offline snapshot"}</span>`;
+  document.getElementById("prob").textContent = (100 * d.probability).toFixed(d.probability < 0.01 ? 2 : 1) + "%";
+  const b = document.getElementById("band"); b.textContent = d.band; b.className = "chip " + d.band;
+  document.getElementById("pct").textContent = `Riskier than ${d.percentile.toFixed(0)}% of US banks in the latest quarter`;
+  const notes = {Low: "No action needed beyond normal monitoring.", Watch: "Review at the next quarterly update.", High: "Consider capping balances above the insured limit.", Critical: "Consider moving balances above the insured limit."};
+  document.getElementById("bandnote").textContent = notes[d.band] + (d.environment_from_older_quarter ? " State conditions are from the latest quarter in the bundle." : "");
+  document.getElementById("drivers").innerHTML = d.drivers.map(x => `<tr><td>${x.label}</td><td class="num">${fmtPct(x.value)}</td><td class="num">${fmtPct(x.peer_median)}</td><td class="${x.effect === "raises risk" ? "up" : "down"}">${x.effect === "raises risk" ? "▲ raises risk" : "▼ lowers risk"}</td></tr>`).join("");
+  document.getElementById("ratios").innerHTML = d.key_ratios.map(x => `<tr><td>${x.label}</td><td class="num">${fmtPct(x.value)}</td><td class="num">${fmtPct(x.peer_median)}</td></tr>`).join("");
+  const series = [["leverage_ratio", "Tier 1 leverage ratio (%)"], ["noncurrent_loans_ratio", "Problem loans / loans (%)"], ["roa", "Return on assets (%)"], ["uninsured_to_deposits", "Uninsured deposits (%)"], ["texas_ratio", "Texas ratio (%)"], ["htm_unrealized_to_equity", "HTM unrealized gain/loss / equity (%)"]];
+  charts.forEach(c => c.destroy()); charts.length = 0;
+  series.forEach(([k, t], i) => charts.push(new Chart(document.getElementById("c" + i), {type: "line", data: {labels: d.history.quarters, datasets: [{data: d.history[k], borderColor: "#14213d", backgroundColor: "#14213d", tension: 0, pointRadius: 3}]}, options: {maintainAspectRatio: false, plugins: {legend: {display: false}, title: {display: true, text: t}}, scales: {x: {ticks: {font: {size: 10}}}}}})));
+  window.scrollTo({top: document.getElementById("bank").offsetTop - 10, behavior: "smooth"});
+}
+(async () => {
+  const m = await (await fetch("/api/model")).json(); const t = m.test_metrics_2015_2025;
+  document.getElementById("kpis").innerHTML = [["Test ROC-AUC", t.ROC_AUC.toFixed(3)], ["Failures caught in top 2%", (100 * t.recall_top2pct).toFixed(0) + "% of failure quarters"], ["Failed banks flagged", (100 * t.banks_caught_top2pct).toFixed(0) + "% of " + m.test_failing_banks], ["Median warning lead", Math.round(t.median_lead_days_top2pct / 30) + " months"]].map(([a, b]) => `<div class="kpi"><span class="muted">${a}</span><b>${b}</b></div>`).join("");
+  document.getElementById("cases").innerHTML = m.cases.map(c => `<tr><td>${c.NAME}</td><td>${c.STALP}</td><td>${c.fail_date}</td><td class="num">top ${c.best_rank_pct < 1 ? c.best_rank_pct.toFixed(2) : c.best_rank_pct.toFixed(1)}%</td><td class="num">${c.lead_days_first_top2pct === null ? "not flagged" : c.lead_days_first_top2pct < 30 ? "under 1 month" : Math.round(c.lead_days_first_top2pct / 30.4) + " months"}</td></tr>`).join("");
+})();
+</script>
+</body>
+</html>
