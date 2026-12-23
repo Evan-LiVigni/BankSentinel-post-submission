@@ -1,0 +1,5 @@
+{
+  "chosen_by": "lowest validation log loss (2011-2014), walk-forward fits",
+  "method": "raw",
+  "note": "Apply to version 3's out-of-sample scores in the app after the team picks version 3."
+}

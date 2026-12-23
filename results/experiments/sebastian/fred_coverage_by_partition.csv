@@ -1,0 +1,4 @@
+partition,state_unemp_change_1y,state_hpi_change_1y
+test,0.9981,0.9981
+train,0.9979,0.9979
+validation,0.9981,0.9981

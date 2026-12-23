@@ -1,0 +1,86 @@
+k,feature,years_dropped,group
+10,charter_savings,4,Bank profile
+10,charter_state_member,4,Bank profile
+10,htm_unrealized_to_equity,4,Interest-rate risk
+10,mutual,4,Bank profile
+10,net_chargeoff_ratio,4,Asset quality
+10,other_borrowings_to_assets,4,Liquidity & funding
+10,past_due_90_to_assets,4,Asset quality
+10,loan_growth_yoy,3,Growth
+10,state_failures_past_year,3,Local & national stress
+10,cash_to_assets,2,Liquidity & funding
+10,deposit_growth_yoy,1,Growth
+10,other_borrowings_change_yoy,1,Version 2 extra
+10,roa_quarterly,1,Earnings
+10,subchapter_s,1,Bank profile
+20,brokered_change_yoy,4,Growth
+20,cash_to_assets,4,Liquidity & funding
+20,charter_savings,4,Bank profile
+20,charter_state_member,4,Bank profile
+20,deposit_growth_yoy,4,Growth
+20,htm_unrealized_to_equity,4,Interest-rate risk
+20,loan_growth_yoy,4,Growth
+20,mutual,4,Bank profile
+20,net_chargeoff_ratio,4,Asset quality
+20,net_interest_margin,4,Earnings
+20,other_borrowings_change_yoy,4,Version 2 extra
+20,other_borrowings_to_assets,4,Liquidity & funding
+20,past_due_90_to_assets,4,Asset quality
+20,state_failures_past_year,4,Local & national stress
+20,subchapter_s,3,Bank profile
+20,community_bank,2,Bank profile
+20,cre_to_capital,2,Loan concentration
+20,dividends_to_equity,2,Version 2 extra
+20,provision_to_assets,2,Asset quality
+20,roa_change_yoy,2,Growth
+20,uninsured_to_deposits,2,Liquidity & funding
+20,bank_age_years,1,Bank profile
+20,charter_state_nonmember,1,Bank profile
+20,core_deposits_to_assets,1,Liquidity & funding
+20,long_term_assets_to_assets,1,Version 2 extra
+20,noncurrent_loans_ratio,1,Asset quality
+20,oreo_to_assets,1,Asset quality
+20,roa,1,Earnings
+20,roa_quarterly,1,Earnings
+20,uninsured_change_yoy,1,Version 2 extra
+33,bank_age_years,4,Bank profile
+33,brokered_change_yoy,4,Growth
+33,cash_to_assets,4,Liquidity & funding
+33,charter_savings,4,Bank profile
+33,charter_state_member,4,Bank profile
+33,community_bank,4,Bank profile
+33,core_deposits_to_assets,4,Liquidity & funding
+33,cre_to_capital,4,Loan concentration
+33,deposit_growth_yoy,4,Growth
+33,dividends_to_equity,4,Version 2 extra
+33,htm_unrealized_to_equity,4,Interest-rate risk
+33,loan_growth_yoy,4,Growth
+33,loans_to_deposits,4,Liquidity & funding
+33,mutual,4,Bank profile
+33,net_chargeoff_ratio,4,Asset quality
+33,net_interest_margin,4,Earnings
+33,noninterest_expense_to_assets,4,Earnings
+33,oreo_to_assets,4,Asset quality
+33,other_borrowings_change_yoy,4,Version 2 extra
+33,other_borrowings_to_assets,4,Liquidity & funding
+33,past_due_90_to_assets,4,Asset quality
+33,provision_to_assets,4,Asset quality
+33,state_failures_past_year,4,Local & national stress
+33,subchapter_s,4,Bank profile
+33,uninsured_change_yoy,4,Version 2 extra
+33,uninsured_to_deposits,4,Liquidity & funding
+33,asset_growth_yoy,3,Growth
+33,long_term_assets_to_assets,3,Version 2 extra
+33,roa_change_yoy,3,Growth
+33,charter_national,2,Bank profile
+33,charter_state_nonmember,2,Bank profile
+33,equity_to_assets,2,Capital
+33,log_assets,2,Bank profile
+33,noncurrent_loans_ratio,2,Asset quality
+33,roa,2,Earnings
+33,tangible_equity_ratio,2,Capital
+33,construction_to_loans,1,Loan concentration
+33,cre_nonres_to_loans,1,Loan concentration
+33,efficiency_ratio,1,Earnings
+33,loans_to_assets,1,Loan concentration
+33,roa_quarterly,1,Earnings
